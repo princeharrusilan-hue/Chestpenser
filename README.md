@@ -1,3 +1,10 @@
+<p align="center">
+  <img src="docs/arduino-exhibit.webp" width="48%" alt="Arduino Exhibit poster from the League of Information Technology Leaders">
+  <img src="docs/chestpenser-team.webp" width="48%" alt="The team presenting Chestpenser at the campus exhibit">
+</p>
+
+<p align="center"><em>Arduino Exhibit · Cavite State University – Trece Martires Campus · January 8, 2026</em></p>
+
 # Chestpenser
 
 **An Arduino vending machine for yellow pad paper and pens.** We built Chestpenser so students who need supplies between classes can buy them on campus. The chest-shaped cabinet holds two motorized dispensers, a coin acceptor, a 16×2 LCD, and four customer buttons.
@@ -77,3 +84,17 @@ Credits follow the original Chestpenser brochure.
 - Cholo Hyun Sarino
 - [Prince Harry A. Silan](https://github.com/princeharrusilan-hue)
 - Marvin Chester Kylle R. Vidallo
+
+## Awards and exhibit highlights
+
+<p align="center">
+  <img src="docs/awards.webp" width="42%" alt="Arduino Exhibit participants holding medals and certificates">
+</p>
+
+<p align="center"><em>Students celebrating at the Arduino Exhibit awards ceremony.</em></p>
+
+<p align="center">
+  <img src="docs/prince.webp" width="80%" alt="Prince Harry A. Silan beside the completed yellow and black Chestpenser cabinet">
+</p>
+
+<p align="center"><em>Prince Harry A. Silan with the finished Chestpenser prototype.</em></p>
