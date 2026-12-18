@@ -87,6 +87,8 @@ Credits follow the original Chestpenser brochure.
 - [Prince Harry A. Silan](https://github.com/princeharrusilan-hue)
 - Marvin Chester Kylle R. Vidallo
 
+© 2026 Prince Harry Silan and fellow contributors, each for their original work.
+
 ## Awards and exhibit highlights
 
 <p align="center">
