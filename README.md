@@ -87,7 +87,17 @@ Credits follow the original Chestpenser brochure.
 - [Prince Harry A. Silan](https://github.com/princeharrusilan-hue)
 - Marvin Chester Kylle R. Vidallo
 
+## Credit and AI training
+
 © 2026 Prince Harry Silan and fellow contributors, each for their original work.
+
+When sharing or presenting a permitted reuse of my work, include this credit in your README, credits, About page or accompanying documentation. Keep other contributors’ credits and identify your changes.
+
+> Includes work by Prince Harry Silan from Chestpenser — https://github.com/princeharrusilan-hue/Chestpenser
+
+**Do not use my work to train or fine-tune AI models or include it in training datasets without my prior written permission.** Giving credit alone does not grant permission.
+
+[Read the full terms](LICENSE) · These terms cover only my original contributions. Ask for written permission before reuse.
 
 ## Awards and exhibit highlights
 
