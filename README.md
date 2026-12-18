@@ -6,6 +6,8 @@
 <p align="center"><em>Arduino Exhibit · Cavite State University – Trece Martires Campus · January 8, 2026</em></p>
 
 # Chestpenser
+ 
+[![Sponsor via GCash](docs/sponsor.svg)](SPONSOR.md)
 
 **An Arduino vending machine for yellow pad paper and pens.** We built Chestpenser so students who need supplies between classes can buy them on campus. The chest-shaped cabinet holds two motorized dispensers, a coin acceptor, a 16×2 LCD, and four customer buttons.
 
@@ -21,9 +23,9 @@
 | :---: | :---: |
 | ![Hand-drawn cabinet with internal dispensing compartments](docs/sketch.jpg) | ![Chestpenser model showing the controls and collection opening](docs/design.jpg) |
 
-| Building the frame | Testing the prototype at the exhibit |
-| :---: | :---: |
-| ![Wooden frame and roller assembly during construction](docs/frame.jpg) | ![Visitors trying Chestpenser at the student exhibit](docs/exhibit.jpg) |
+| Building the frame | Wiring the prototype | Testing the prototype at the exhibit |
+| :---: | :---: | :---: |
+| ![Wooden frame and roller assembly during construction](docs/frame.jpg) | ![Team members connecting the Arduino and sensors on a test board](docs/wiring.webp) | ![Visitors trying Chestpenser at the student exhibit](docs/exhibit.jpg) |
 
 ## Buying supplies
 
